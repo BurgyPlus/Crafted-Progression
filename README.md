@@ -1,6 +1,6 @@
 ![Crafted Progression Title Banner](https://cdn.modrinth.com/data/cached_images/f69fca0b6fc5d3f7e1f30088098ce00a72aab230.png)
 # Overview
-**Crafted Progression is a loosely organized, long-term, progression-based guide, designed around exploring all Minecraft has to offer, while evoking an intense yet fulfilling experience.**
+**Crafted Progression is an advancement-based progression guide designed around exploring all Minecraft has to offer.**
 ## Tiers
 Tiers, ranging from Wood to Netherite, are the groups that determine which Advancements must be completed and which items, tools, armor, etc., can be used. Crafted Progression is designed to be flexible about which items the player links to each tier, allowing each experience to differ according to the player's liking. (The default for this, of course, is the tools and armor sets matching the names of each tier.)
 
